@@ -4,6 +4,8 @@
 
 ## 1.2. Component Diagram
 
+![Diagrama de componentes ](https://github.com/SDasty/Capy-dasty-/assets/103962485/67972f4d-daa1-4f5c-a0db-1cd2112458ab)
+
 ## 1.3. Data Model
 ![tablas entrega3](https://github.com/SDasty/Capy-dasty-/assets/103962485/8e874e94-5469-465f-a567-69c943655e32)
 
