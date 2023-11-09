@@ -12,6 +12,8 @@
 
 ## Slogan
 '**Estudia tranquilo, estudia con Capy**'
+'Study calmly, study with Capy'
+
 ## Screenshots
 ![image](https://github.com/SDasty/Capy-dasty-/assets/103962485/51b378a5-1879-4386-817e-675994e20c30)
 ![image](https://github.com/SDasty/Capy-dasty-/assets/103962485/6383715b-7139-47da-ae0e-38dbd0104cfb)
