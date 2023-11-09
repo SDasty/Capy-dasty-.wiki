@@ -7,6 +7,8 @@
 ![tablas entrega3](https://github.com/SDasty/Capy-dasty-/assets/103962485/8e874e94-5469-465f-a567-69c943655e32)
 
 # 2. Corporate Image
+![Imagen 10](https://github.com/SDasty/Capy-dasty-/assets/103962485/5e5ce0da-b685-480d-839f-44fbadba03b3)
+
 ## Slogan
 '**Estudia tranquilo, estudia con Capy**'
 ## Screenshots
