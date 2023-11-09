@@ -30,7 +30,7 @@ Calculate your score screen
 
 # 3. Repository
 
-Here the [Main Repository](https://github.com/jmespitiag/Capy)
+Here the [Main Repository](https://github.com/SDasty/Capy-dasty-)
 
 # 4. Video
 
@@ -38,4 +38,4 @@ Here the [Youtube Video](https://www.youtube.com/watch?v=1uypzx87b4g)
 
 # 5. Project management 
 
-Here the [Weeklys](https://github.com/jmespitiag/Capy/wiki/Weeklys), Here the [Retrospective](https://github.com/jmespitiag/Capy/wiki/Retrospective), Here the [Backlog](https://github.com/users/jmespitiag/projects/3/views/1), All class assignments are on the [Wiki](https://github.com/jmespitiag/Capy/wiki)
+Here the [Weeklys](https://github.com/SDasty/Capy-dasty-/wiki/Weeklys), Here the [Retrospective](https://github.com/jmespitiag/Capy/wiki/Retrospective), Here the [Backlog](https://github.com/users/SDasty/projects/4), All class assignments are on the [Wiki](https://github.com/SDasty/Capy-dasty-/wiki/)
