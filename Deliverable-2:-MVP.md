@@ -4,7 +4,7 @@
 ## 1.2. Component Diagram
 
 ## 1.3. Data Model
-![](https://i.ibb.co/q9sfSjT/Whats-App-Image-2023-10-19-at-10-15-36-1.jpg)
+
 # 2. Corporate Image
 ## Slogan
 '**Estudia tranquilo, estudia con Capy**'
