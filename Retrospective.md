@@ -1,5 +1,5 @@
-#Deliverable 2
-##General
+# Deliverable 2
+## General
 We delivered a much-improved pitch and received positive feedback on our presentation. Moreover, our app is now functional, meeting the two most crucial requirements.
 
 ## Daniel Betancur
