@@ -12,6 +12,7 @@
 
 ## Slogan
 '**Estudia tranquilo, estudia con Capy**'
+
 'Study calmly, study with Capy'
 
 ## Screenshots
