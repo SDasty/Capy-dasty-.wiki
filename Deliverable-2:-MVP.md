@@ -1,6 +1,7 @@
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
-![Diagrama de despliegue entrega 3](https://github.com/SDasty/Capy-dasty-/assets/103962485/12c00a48-46e5-47f8-a6f6-72f331052854)
+![Diagrama de despliegue](https://github.com/SDasty/Capy-dasty-/assets/103962485/9c8c30c2-bcfa-4bf5-be97-104a59de46d7)
+
 ## 1.2. Component Diagram
 
 ## 1.3. Data Model
