@@ -67,3 +67,13 @@ no really
 
 **- What have you planned for this week?**
 do the delivery, and update github, like wikis and tasks
+
+# Week #:
+**-What work did you complete last week?**
+i complete all delivery 3
+
+**- Are you facing any problem or issues?**
+I have little time left and I have many worries apart from the project that steal my time
+
+**- What have you planned for this week?**
+do the thing of showing the universities, and try to organize the code, since it is very mixed up
