@@ -68,7 +68,7 @@ no really
 **- What have you planned for this week?**
 do the delivery, and update github, like wikis and tasks
 
-# Week #:
+# Week 16:
 **-What work did you complete last week?**
 i complete all delivery 3
 
@@ -77,3 +77,13 @@ I have little time left and I have many worries apart from the project that stea
 
 **- What have you planned for this week?**
 do the thing of showing the universities, and try to organize the code, since it is very mixed up
+
+# Week 17:
+**-What work did you complete last week?**
+I made the requirement to show universities
+
+**- Are you facing any problem or issues?**
+The organization of the code is not as easy as I expected, so I had to leave it for the next week
+
+**- What have you planned for this week?**
+gradually organize the code
