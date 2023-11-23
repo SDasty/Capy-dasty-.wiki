@@ -61,7 +61,7 @@ Here the [Main Repository](https://github.com/SDasty/Capy-dasty-)
 
 # 7. Video
 
-Here the [Youtube Video]()
+Here the [Youtube Video](https://www.youtube.com/watch?v=S3uaqGI7pvM)
 
 # 8. Project management 
 
