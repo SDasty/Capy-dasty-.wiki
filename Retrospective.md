@@ -10,5 +10,7 @@ We faced challenges with the vocational test but found the necessary support to 
 ## Waiting for the Sprint Review...
 
 What should we continue to do (best practices)?
+
 What should we start doing (process improvements)? 
+
 What should we stop doing (process problems and bottlenecks)?
