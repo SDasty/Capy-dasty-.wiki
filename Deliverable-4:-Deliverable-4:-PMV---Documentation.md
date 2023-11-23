@@ -31,11 +31,14 @@
 
 
 ## 3.2 Implementation View
-
+![Diagrama de componentes ](https://github.com/SDasty/Capy-dasty-/assets/103962485/67972f4d-daa1-4f5c-a0db-1cd2112458ab)
 
 
 
 ## 3.3 Deployement View
+![deployment](https://github.com/SDasty/Capy-dasty-/assets/103962485/dacf4aed-3432-4faf-927f-c3b0811feecc)
+
+
 
 
 # 4.  Usability analysis
