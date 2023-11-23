@@ -50,6 +50,7 @@
 | there are images that do not load well  | solve image problems | YES |
 | Only the universities of the degree that comes first should appear| put the universities of the area that came out first| NO |
 | The vocational test can only be taken once per login| give the possibility of taking the test many times per login| NO |
+| that calculating grade not only tells the average but also how much is needed to win the subject | Make the grade calculator calculate how much is the minimum to win the subject | NO |
 
 # 5. Future work
 In the future I want to implement a good login with email integration, improve the appearance of the page and add new tools that can help all students
