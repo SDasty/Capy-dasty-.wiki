@@ -38,4 +38,4 @@ Here the [Youtube Video](https://www.youtube.com/watch?v=1uypzx87b4g)
 
 # 5. Project management 
 
-Here the [Weeklys](https://github.com/SDasty/Capy-dasty-/wiki/Weeklys), Here the [Retrospective](https://github.com/jmespitiag/Capy/wiki/Retrospective), Here the [Backlog](https://github.com/users/SDasty/projects/4), All class assignments are on the [Wiki](https://github.com/SDasty/Capy-dasty-/wiki/)
+Here the [Weeklys](https://github.com/SDasty/Capy-dasty-/wiki/Weeklys), Here the [Retrospective](https://github.com/SDasty/Capy-dasty-/wiki/Retrospective), Here the [Backlog](https://github.com/users/SDasty/projects/4), All class assignments are on the [Wiki](https://github.com/SDasty/Capy-dasty-/wiki/)
