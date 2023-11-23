@@ -19,14 +19,19 @@
 
 # 2. Poster
 
+![fileCUsersDastyDownloadsimagen_2023-11-22_213748005 svg (1)](https://github.com/SDasty/Capy-dasty-/assets/103962485/cd25a65b-cd3c-4bea-bb3e-8646b9ef1537)
 
 
 
 # 3. System design
 
 ## 3.1 Data Model
+![datamodel](https://github.com/SDasty/Capy-dasty-/assets/103962485/e18963e2-abe8-4c6c-9b9f-3958addc49a1)
+
+
 
 ## 3.2 Implementation View
+
 
 
 
